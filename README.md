@@ -10,12 +10,13 @@ Orbit adalah aplikasi charting untuk Windows. Susun watchlist lintas pasar, band
 
 *Contoh tampilan Orbit Midnight. Angka dalam gambar bukan data terkini.*
 
-## Orbit Desktop v0.1.4
+## Orbit Desktop v0.1.5
 
-- Toolbar memenuhi lebar layar saat masuk fullscreen melalui tombol atau F11. Saat keluar, ruang untuk kontrol jendela kembali seperti semula.
-- Jika pemeriksaan pembaruan terkena batas API GitHub (HTTP 403), Orbit mencoba halaman rilis publik. Jika halaman rilis terbuka, pilih installer di bagian **Assets**.
-
-Pengguna v0.1.3 yang mengalami HTTP 403 dapat [mengunduh installer v0.1.4 langsung](https://github.com/SuryaAssistant/orbit-desktop/releases/download/v0.1.4/Orbit.Setup.0.1.4.exe). Tutup Orbit sebelum memasang pembaruan.
+- **Orbit Agenda** menyatukan jadwal aset dalam daftar pantau. Buka penanda di chart untuk melihat detail, sumber, dan pilihan pengingat. Pengingat berjalan selama Orbit terbuka.
+- **Kalender sesuai aset** menampilkan jadwal dividen dan estimasi laporan emiten, rapat BI, FOMC untuk saham AS dan kripto, serta pendanaan kontrak dan jatuh tempo opsi kripto jika tersedia.
+- **Berita** kini punya tab tersendiri dengan estimasi nada judul. Label Bullish, Bearish, dan Netral berbasis kata kunci dan tidak memprediksi pergerakan harga.
+- **IHSG** bisa dicari dengan IDX:COMPOSITE. Pilihan harian dari ANCI beralih ke Yahoo Finance.
+- Orbit menampilkan ikon pembaruan di samping versi. Pilih ikon untuk memeriksa rilis terbaru.
 
 ## Instalasi
 
@@ -23,10 +24,10 @@ Pengguna v0.1.3 yang mengalami HTTP 403 dapat [mengunduh installer v0.1.4 langsu
 2. Periksa SHA-256 file dengan PowerShell. Sesuaikan nama file jika versi berubah.
 
    ~~~powershell
-   Get-FileHash "$HOME\Downloads\Orbit.Setup.0.1.4.exe" -Algorithm SHA256
+   Get-FileHash "$HOME\Downloads\Orbit.Setup.0.1.5.exe" -Algorithm SHA256
    ~~~
 
-3. Cocokkan hasilnya dengan [catatan rilis v0.1.4](https://github.com/SuryaAssistant/orbit-desktop/releases/tag/v0.1.4). Versi 0.1.4 belum ditandatangani secara digital. Jangan jalankan file jika nilainya berbeda.
+3. Cocokkan hasilnya dengan [catatan rilis v0.1.5](https://github.com/SuryaAssistant/orbit-desktop/releases/tag/v0.1.5). Versi 0.1.5 belum ditandatangani secara digital. Jangan jalankan file jika nilainya berbeda.
 4. Jalankan installer dan ikuti petunjuknya. Python dan Node.js sudah disertakan.
 
 Gunakan Windows x64 dengan koneksi internet untuk harga, berita, dan pemeriksaan pembaruan.

@@ -1,26 +1,29 @@
-## Orbit Desktop untuk Windows x64
+## Orbit Desktop v0.1.5 untuk Windows x64
 
-Unduh **Orbit.Setup.0.1.4.exe** di bagian Assets. Python dan Node.js sudah disertakan.
+Unduh **Orbit.Setup.0.1.5.exe** di bagian Assets. Tutup Orbit sebelum memasang pembaruan.
 
-### Perbaikan di v0.1.4
+### Satu agenda untuk seluruh daftar pantau
 
-- **Fullscreen.** Toolbar memenuhi lebar jendela tanpa celah di sebelah kanan saat memakai tombol layar penuh atau F11. Kontrol Windows kembali saat keluar dari fullscreen.
-- **Pemeriksaan pembaruan.** Jika API GitHub menolak permintaan atau kuotanya habis (HTTP 403), Orbit mencoba membaca versi dari halaman rilis publik. Pada jalur ini, pilih installer di bagian Assets untuk mengunduh.
+- **Orbit Agenda** menyatukan jadwal aset dalam daftar pantau. Buka penanda di chart untuk melihat detail, sumber, dan pilihan pengingat. Pengingat berjalan selama Orbit terbuka.
+- **Kalender sesuai aset** menampilkan jadwal dividen dan estimasi laporan emiten, rapat BI, FOMC untuk saham AS dan kripto, serta pendanaan kontrak dan jatuh tempo opsi kripto jika tersedia.
+- **Berita** kini punya tab tersendiri dengan estimasi nada judul. Label Bullish, Bearish, dan Netral berbasis kata kunci dan tidak memprediksi pergerakan harga.
+- **IHSG** bisa dicari dengan IDX:COMPOSITE. Pilihan harian dari ANCI beralih ke Yahoo Finance.
+- Orbit menampilkan ikon pembaruan di samping versi. Pilih ikon untuk memeriksa rilis terbaru.
 
-Jika v0.1.3 menampilkan HTTP 403, unduh installer dari rilis ini secara manual lalu tutup Orbit sebelum memasangnya.
+Agenda memeriksa pembaruan setiap lima menit saat aktif. Cakupan dan waktu publikasi berbeda untuk tiap sumber. Periksa kembali jadwal pada tautan sumber.
 
 ### Verifikasi installer
 
-Installer belum ditandatangani secara digital. Ukuran file 133.034.539 byte. Jalankan perintah ini di PowerShell dari folder unduhan.
+Installer belum ditandatangani secara digital. Ukuran file 133,077,448 byte. Jalankan di PowerShell dari folder unduhan.
 
 ~~~powershell
-Get-FileHash .\Orbit.Setup.0.1.4.exe -Algorithm SHA256
+Get-FileHash .\Orbit.Setup.0.1.5.exe -Algorithm SHA256
 ~~~
 
 SHA-256 yang diharapkan
 
 ~~~text
-443FE3D817E74025A47242AA647B388BA155B47F29A6B29DE052EB94EC01AED7
+F05CC25540234B68B036C6317610D32991D30BD437FD1E14D6BC709BF7B5E020
 ~~~
 
-Jika hasilnya berbeda, jangan jalankan file. Untuk pembaruan, tutup Orbit terlebih dahulu. Koneksi internet diperlukan untuk data pasar. Frekuensi pembaruan bergantung pada penyedia.
+Jangan jalankan installer jika hasilnya berbeda.
