@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit Desktop — Seluruh pasar, dalam satu pandangan.</title>
+<meta name="description" content="Pantau IHSG, saham global, forex, komoditas dan kripto dalam satu aplikasi charting untuk Windows.">
+<link rel="icon" href="orbit.ico">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#08090d;color:#f6f5ff;font:16px/1.6 "Segoe UI",Arial,sans-serif;--accent:#b19aff;--muted:#aaaabd;--line:#282730}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:hover,summary:hover{color:var(--accent)}
+.wrap{width:min(1160px,92%);margin:auto}header,nav,.brand,.actions,footer,.tabs,.download{display:flex;align-items:center;gap:24px}
+header,footer{justify-content:space-between}header{height:78px;border-bottom:1px solid var(--line)}
+.brand{font-size:25px;letter-spacing:-1px;font-weight:720;gap:10px}.brand img{width:35px}nav,footer{font-size:14px;color:#c0bfd1}
+.hero{text-align:center;padding:76px 0 0;background:radial-gradient(ellipse 64% 45% at 50% 56%,#38266e70,transparent)}
+.version{color:var(--accent);font:600 13px monospace;letter-spacing:1px}
+.version::before{content:'';display:inline-block;background:#54dbaf;width:7px;height:7px;margin:0 10px 2px 0;border-radius:100%;box-shadow:0 0 12px #54dbaf80}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(39px,6.3vw,86px);line-height:1.03;letter-spacing:-.059em;margin:24px 0}
+h1 span{color:var(--accent)}p,details,figcaption{color:var(--muted)}.hero p{max-width:585px;margin:auto;font-size:clamp(16px,1.6vw,19px)}
+.actions{justify-content:center;margin:30px 0 12px}.download{display:inline-flex;background:#ae96ff;color:#100925;font-weight:700;padding:14px 23px;border-radius:10px;gap:12px;line-height:1.4}
+.download:hover{background:#c9baff;color:#100925}small,figcaption{font-size:13px;color:var(--muted)}small a,details a,figcaption a{text-decoration:underline;text-underline-offset:3px}
+.tabs{justify-content:center;gap:4px;margin:50px auto 18px}.tabs button{background:none;color:#b9b8cc;border:1px solid transparent;border-radius:8px;padding:8px 16px;font-size:14px}
+.tabs button[aria-pressed=true]{background:#262039;color:#d4c8ff;border-color:#55457f}
+figure img{display:block;width:100%;border-radius:15px;border:1px solid #494059;box-shadow:0 0 0 6px #ffffff06,0 28px 70px #0007}
+figcaption{padding:18px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;padding:72px 0}
+article{border-top:1px solid var(--line);padding-top:22px}article b{font:14px monospace;color:var(--accent)}h3{font-size:23px;letter-spacing:-.04em;margin:14px 0 8px}
+#panduan{max-width:800px;margin:20px auto 95px}h2{font-size:36px;letter-spacing:-.045em;margin-bottom:24px}details{padding:18px 0;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;color:#f5f3ff;font-weight:600}details p{margin-top:12px}code{overflow-wrap:anywhere}footer{padding:26px 0;border-top:1px solid var(--line)}
+@media(max-width:700px){.grid{grid-template-columns:1fr;gap:22px;padding:36px 0}.hero{padding-top:52px}nav{gap:14px}nav a:first-child{display:none}.tabs button{padding:7px 10px}.brand{font-size:21px}footer{flex-wrap:wrap;gap:12px}header{height:66px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header class="wrap"><a class="brand" href="./"><img src="orbit.ico" alt="">Orbit</a><nav><a href="#tampilan">Tampilan</a><a href="#panduan">Panduan</a><a href="https://github.com/SuryaAssistant/orbit-desktop/releases">Rilis ↗</a></nav></header>
+<main>
+<section class="hero"><div class="wrap">
+<a class="version" href="https://github.com/SuryaAssistant/orbit-desktop/releases/tag/v0.1.3">ORBIT DESKTOP · v0.1.3</a>
+<h1>Seluruh pasar,<br><span>dalam satu pandangan.</span></h1>
+<p>Dari pembukaan IHSG hingga pergerakan Bitcoin malam ini. Pantau aset pilihanmu, bandingkan tren, dan tandai level penting tanpa berpindah aplikasi.</p>
+<div class="actions"><a class="download" href="https://github.com/SuryaAssistant/orbit-desktop/releases/download/v0.1.3/Orbit.Setup.0.1.3.exe"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zM10 0h8v8h-8zM0 10h8v8H0zM10 10h8v8h-8z"/></svg>Unduh untuk Windows</a></div>
+<small>Windows x64 · 133 MB · <a href="#panduan">Verifikasi installer</a></small>
+<div class="tabs" id="tampilan"><button aria-pressed="true">IHSG</button><button aria-pressed="false">AAPL vs S&amp;P 500</button></div>
+<figure><a id="zoom" href="ihsg.png"><img id="shot" src="ihsg.png" width="1280" height="720" style="height:auto" alt="Chart harian IHSG dengan watchlist, Stochastic, dan volume"></a><figcaption>Orbit Midnight · Contoh tampilan chart, bukan harga terkini. Klik gambar untuk memperbesar.</figcaption></figure>
+</div></section>
+<div class="wrap">
+<section class="grid">
+<article><b>01 / WATCHLIST</b><h3>Apa yang bergerak?</h3><p>Susun saham IDX, indeks global, forex, komoditas, dan kripto sesuai urutan yang ingin kamu periksa setiap pagi.</p></article>
+<article><b>02 / SERIES COMPARE</b><h3>Apakah pasar ikut naik?</h3><p>Bandingkan saham dengan indeks acuannya pada satu chart. Lihat kapan pergerakannya mulai berbeda.</p></article>
+<article><b>03 / ALERT</b><h3>Kapan perlu melihat lagi?</h3><p>Tandai area harga dan pasang alert. Orbit memantau kondisi pilihanmu selama aplikasi terbuka dan data tersedia.</p></article>
+</section>
+<section id="panduan"><h2>Mulai dengan Orbit</h2>
+<details open><summary>Bagaimana cara memasang Orbit?</summary><p>Unduh installer dari GitHub Releases. Versi ini belum ditandatangani secara digital. Sebelum menjalankannya, cocokkan SHA-256 dengan nilai di <a href="https://github.com/SuryaAssistant/orbit-desktop/releases/tag/v0.1.3">catatan rilis</a>. Jika sesuai, buka installer dan ikuti petunjuknya. Python dan Node.js tidak perlu dipasang terpisah.</p></details>
+<details><summary>Apakah harga selalu real-time?</summary><p>Frekuensi pembaruan dan panjang riwayat bergantung pada pasar dan penyedia. Periksa status data di dekat ticker. Orbit membutuhkan internet untuk memuat harga dan berita.</p></details>
+<details><summary>Bagaimana cara mendapatkan versi terbaru?</summary><p>Klik nomor versi di samping logo Orbit. Jika tersedia pembaruan, unduh installer lalu tutup Orbit sebelum menjalankannya.</p></details>
+<details><summary>Di mana saya bisa melaporkan masalah?</summary><p>Buka <a href="https://github.com/SuryaAssistant/orbit-desktop/issues">GitHub Issues</a>. Sertakan versi aplikasi, simbol, timeframe, dan langkah untuk mengulangi masalah. Hapus informasi pribadi dari tangkapan layar.</p></details>
+</section>
+<footer><a class="brand" href="./"><img src="orbit.ico" alt="">Orbit</a><a href="https://github.com/SuryaAssistant/orbit-desktop">GitHub ↗</a></footer>
+</div></main>
+<script>
+const tabs=document.querySelectorAll('.tabs button'),shot=document.querySelector('#shot'),first=shot.alt
+tabs.forEach((tab,i)=>tab.onclick=()=>{
+ tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===tab)))
+ shot.src=document.querySelector('#zoom').href=i?'compare.png':'ihsg.png'
+ shot.alt=i?'Perbandingan AAPL dan indeks S&P 500 di Orbit Midnight':first
+})
+</script>
+</html>
