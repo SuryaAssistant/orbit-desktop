@@ -10,16 +10,23 @@ Orbit adalah aplikasi charting untuk Windows. Susun watchlist lintas pasar, band
 
 *Contoh tampilan Orbit Midnight. Angka dalam gambar bukan data terkini.*
 
+## Orbit Desktop v0.1.4
+
+- Toolbar memenuhi lebar layar saat masuk fullscreen melalui tombol atau F11. Saat keluar, ruang untuk kontrol jendela kembali seperti semula.
+- Jika pemeriksaan pembaruan terkena batas API GitHub (HTTP 403), Orbit mencoba halaman rilis publik. Jika halaman rilis terbuka, pilih installer di bagian **Assets**.
+
+Pengguna v0.1.3 yang mengalami HTTP 403 dapat [mengunduh installer v0.1.4 langsung](https://github.com/SuryaAssistant/orbit-desktop/releases/download/v0.1.4/Orbit.Setup.0.1.4.exe). Tutup Orbit sebelum memasang pembaruan.
+
 ## Instalasi
 
 1. Buka [rilis terbaru](https://github.com/SuryaAssistant/orbit-desktop/releases/latest) dan unduh installer Orbit Setup berformat .exe.
 2. Periksa SHA-256 file dengan PowerShell. Sesuaikan nama file jika versi berubah.
 
    ~~~powershell
-   Get-FileHash "$HOME\Downloads\Orbit.Setup.0.1.3.exe" -Algorithm SHA256
+   Get-FileHash "$HOME\Downloads\Orbit.Setup.0.1.4.exe" -Algorithm SHA256
    ~~~
 
-3. Cocokkan hasilnya dengan catatan rilis. Versi 0.1.3 belum ditandatangani secara digital. Jangan jalankan file jika nilainya berbeda.
+3. Cocokkan hasilnya dengan [catatan rilis v0.1.4](https://github.com/SuryaAssistant/orbit-desktop/releases/tag/v0.1.4). Versi 0.1.4 belum ditandatangani secara digital. Jangan jalankan file jika nilainya berbeda.
 4. Jalankan installer dan ikuti petunjuknya. Python dan Node.js sudah disertakan.
 
 Gunakan Windows x64 dengan koneksi internet untuk harga, berita, dan pemeriksaan pembaruan.
