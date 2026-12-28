@@ -1,29 +1,24 @@
-## Orbit Desktop v0.1.5 untuk Windows x64
+## Orbit Desktop 1.0.0
 
-Unduh **Orbit.Setup.0.1.5.exe** di bagian Assets. Tutup Orbit sebelum memasang pembaruan.
+Buka tab **Portofolio** di samping Watchlist, lalu pilih **+ Transaksi** untuk mulai mencatat pembelian dan penjualan.
 
-### Satu agenda untuk seluruh daftar pantau
+- **Portofolio lintas pasar** menampilkan nilai dalam rupiah dan dolar, komposisi aset, serta laba/rugi harian dan sejak awal.
+- **Riwayat transaksi** mendukung input jumlah unit atau nominal. Orbit mencari harga dan kurs historis sesuai tanggal jika tersedia. Periksa harga eksekusi sebelum menyimpan.
+- **Penanda di chart** menunjukkan pembelian, penjualan, dan garis harga rata-rata. Masing-masing tampilan bisa disembunyikan.
+- **Pembaruan harga** mengambil NAB reksa dana dan kurs tanpa perlu membuka chart satu per satu. Chart cadangan BTCUSD diberi label Offline saat koneksi terputus.
 
-- **Orbit Agenda** menyatukan jadwal aset dalam daftar pantau. Buka penanda di chart untuk melihat detail, sumber, dan pilihan pengingat. Pengingat berjalan selama Orbit terbuka.
-- **Kalender sesuai aset** menampilkan jadwal dividen dan estimasi laporan emiten, rapat BI, FOMC untuk saham AS dan kripto, serta pendanaan kontrak dan jatuh tempo opsi kripto jika tersedia.
-- **Berita** kini punya tab tersendiri dengan estimasi nada judul. Label Bullish, Bearish, dan Netral berbasis kata kunci dan tidak memprediksi pergerakan harga.
-- **IHSG** bisa dicari dengan IDX:COMPOSITE. Pilihan harian dari ANCI beralih ke Yahoo Finance.
-- Orbit menampilkan ikon pembaruan di samping versi. Pilih ikon untuk memeriksa rilis terbaru.
+Catatan transaksi disimpan lokal di perangkat. Harga dan kurs bergantung pada ketersediaan sumber data.
 
-Agenda memeriksa pembaruan setiap lima menit saat aktif. Cakupan dan waktu publikasi berbeda untuk tiap sumber. Periksa kembali jadwal pada tautan sumber.
+### Windows x64
 
-### Verifikasi installer
-
-Installer belum ditandatangani secara digital. Ukuran file 133,077,448 byte. Jalankan di PowerShell dari folder unduhan.
+Unduh `Orbit.Setup.1.0.0.exe`. Installer belum ditandatangani secara digital. Jalankan perintah berikut di PowerShell dan cocokkan hasilnya sebelum memasang.
 
 ~~~powershell
-Get-FileHash .\Orbit.Setup.0.1.5.exe -Algorithm SHA256
+Get-FileHash "$HOME\Downloads\Orbit.Setup.1.0.0.exe" -Algorithm SHA256
 ~~~
 
-SHA-256 yang diharapkan
+SHA-256
 
 ~~~text
-F05CC25540234B68B036C6317610D32991D30BD437FD1E14D6BC709BF7B5E020
+C1924C9D800A31B6A180FB1F273C4FFA927AA5294D6EC7BF3630F2CF98BC4AC4
 ~~~
-
-Jangan jalankan installer jika hasilnya berbeda.

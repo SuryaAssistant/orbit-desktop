@@ -10,7 +10,14 @@ Orbit adalah aplikasi charting untuk Windows. Susun watchlist lintas pasar, band
 
 *Contoh tampilan Orbit Midnight. Angka dalam gambar bukan data terkini.*
 
-## Orbit Desktop v0.1.5
+## Orbit Desktop v1.0.0
+
+- **Portofolio lintas pasar** menampilkan nilai dalam rupiah dan dolar, komposisi aset, serta laba/rugi harian dan sejak awal.
+- **Riwayat transaksi** mendukung input jumlah unit atau nominal. Orbit mencari harga dan kurs historis sesuai tanggal jika tersedia. Periksa harga eksekusi sebelum menyimpan.
+- **Penanda di chart** menunjukkan pembelian, penjualan, dan garis harga rata-rata. Masing-masing tampilan bisa disembunyikan.
+- **Pembaruan harga** mengambil NAB reksa dana dan kurs tanpa perlu membuka chart satu per satu. Chart cadangan BTCUSD diberi label Offline saat koneksi terputus.
+
+## Fitur lainnya
 
 - **Orbit Agenda** menyatukan jadwal aset dalam daftar pantau. Buka penanda di chart untuk melihat detail, sumber, dan pilihan pengingat. Pengingat berjalan selama Orbit terbuka.
 - **Kalender sesuai aset** menampilkan jadwal dividen dan estimasi laporan emiten, rapat BI, FOMC untuk saham AS dan kripto, serta pendanaan kontrak dan jatuh tempo opsi kripto jika tersedia.
@@ -24,10 +31,10 @@ Orbit adalah aplikasi charting untuk Windows. Susun watchlist lintas pasar, band
 2. Periksa SHA-256 file dengan PowerShell. Sesuaikan nama file jika versi berubah.
 
    ~~~powershell
-   Get-FileHash "$HOME\Downloads\Orbit.Setup.0.1.5.exe" -Algorithm SHA256
+   Get-FileHash "$HOME\Downloads\Orbit.Setup.1.0.0.exe" -Algorithm SHA256
    ~~~
 
-3. Cocokkan hasilnya dengan [catatan rilis v0.1.5](https://github.com/SuryaAssistant/orbit-desktop/releases/tag/v0.1.5). Versi 0.1.5 belum ditandatangani secara digital. Jangan jalankan file jika nilainya berbeda.
+3. Cocokkan hasilnya dengan [catatan rilis v1.0.0](https://github.com/SuryaAssistant/orbit-desktop/releases/tag/v1.0.0). Versi 1.0.0 belum ditandatangani secara digital. Jangan jalankan file jika nilainya berbeda.
 4. Jalankan installer dan ikuti petunjuknya. Python dan Node.js sudah disertakan.
 
 Gunakan Windows x64 dengan koneksi internet untuk harga, berita, dan pemeriksaan pembaruan.
