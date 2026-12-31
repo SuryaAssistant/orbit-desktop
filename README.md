@@ -2,7 +2,7 @@
 
 **Seluruh pasar, dalam satu pandangan.**
 
-Orbit adalah aplikasi charting untuk Windows. Susun watchlist lintas pasar, bandingkan saham dengan indeks acuannya, lalu tandai level harga yang perlu dipantau.
+Orbit adalah aplikasi portofolio dan charting untuk Windows. Buka Beranda untuk melihat pertumbuhan aset, arus kas, dan berita makro. Susun watchlist lintas pasar, bandingkan saham dengan indeks acuannya, lalu tandai level harga yang perlu dipantau.
 
 [**Unduh Orbit untuk Windows x64**](https://github.com/SuryaAssistant/orbit-desktop/releases/latest) · [Catatan rilis](https://github.com/SuryaAssistant/orbit-desktop/releases) · [Laporkan masalah](https://github.com/SuryaAssistant/orbit-desktop/issues)
 
@@ -10,7 +10,12 @@ Orbit adalah aplikasi charting untuk Windows. Susun watchlist lintas pasar, band
 
 *Contoh tampilan Orbit Midnight. Angka dalam gambar bukan data terkini.*
 
-## Orbit Desktop v1.0.0
+## Orbit Desktop v1.1.0
+
+- **Beranda** menampilkan perkembangan portofolio, alokasi aset, dan sorotan makro. Pilih **Chart** untuk membuka grafik dan **Home** untuk kembali.
+- **Kas** mencatat saldo awal, setoran, dan penarikan secara terpisah dari hasil investasi. Buka Pola setoran untuk membandingkan catatan per tahun.
+- **Nilai investasi bulanan** menampilkan hingga 12 bulan selesai tanpa kas. Pilih akhir kuartal untuk melihat kontribusi per aset jika data lengkap. Hasil mencakup perubahan kurs dan belum memasukkan dividen.
+- **Pencarian transaksi** mendukung ticker, catatan, dan rentang tanggal. Buka total hasil pencarian untuk melihat pembelian dan penjualan per mata uang.
 
 - **Portofolio lintas pasar** menampilkan nilai dalam rupiah dan dolar, komposisi aset, serta laba/rugi harian dan sejak awal.
 - **Riwayat transaksi** mendukung input jumlah unit atau nominal. Orbit mencari harga dan kurs historis sesuai tanggal jika tersedia. Periksa harga eksekusi sebelum menyimpan.
@@ -31,10 +36,10 @@ Orbit adalah aplikasi charting untuk Windows. Susun watchlist lintas pasar, band
 2. Periksa SHA-256 file dengan PowerShell. Sesuaikan nama file jika versi berubah.
 
    ~~~powershell
-   Get-FileHash "$HOME\Downloads\Orbit.Setup.1.0.0.exe" -Algorithm SHA256
+   Get-FileHash "$HOME\Downloads\Orbit.Setup.1.1.0.exe" -Algorithm SHA256
    ~~~
 
-3. Cocokkan hasilnya dengan [catatan rilis v1.0.0](https://github.com/SuryaAssistant/orbit-desktop/releases/tag/v1.0.0). Versi 1.0.0 belum ditandatangani secara digital. Jangan jalankan file jika nilainya berbeda.
+3. Cocokkan hasilnya dengan [catatan rilis v1.1.0](https://github.com/SuryaAssistant/orbit-desktop/releases/tag/v1.1.0). Versi 1.1.0 belum ditandatangani secara digital. Jangan jalankan file jika nilainya berbeda.
 4. Jalankan installer dan ikuti petunjuknya. Python dan Node.js sudah disertakan.
 
 Gunakan Windows x64 dengan koneksi internet untuk harga, berita, dan pemeriksaan pembaruan.
@@ -57,7 +62,7 @@ Tema Orbit Midnight, Original, dan Daylight dapat dipilih dari bar atas. Prefere
 
 ## Pembaruan dan bantuan
 
-Orbit memeriksa GitHub Releases saat dibuka dan setiap enam jam. Klik nomor versi di samping logo untuk memeriksa secara manual. Jika versi baru tersedia, unduh installer dan tutup Orbit sebelum memasang pembaruan.
+Orbit memeriksa GitHub Releases saat dibuka dan setiap enam jam. Klik nomor versi di samping logo untuk memeriksa secara manual. Dari v1.0.0 atau lebih lama, pasang v1.1.0 secara manual. Untuk rilis berikutnya, pilih **Unduh dan instal** di Orbit. Orbit memeriksa ukuran dan SHA-256 sebelum membuka installer dan menutup aplikasi. Jika verifikasi belum tersedia, coba lagi nanti.
 
 Saat membuat [laporan bug](https://github.com/SuryaAssistant/orbit-desktop/issues/new), cantumkan versi Orbit, versi Windows, simbol, sumber data, timeframe, serta langkah untuk mengulangi masalah. Jangan sertakan token, kredensial, atau informasi pribadi.
 
